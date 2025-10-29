@@ -31,5 +31,5 @@ It allows users to quickly get the current temperature, wind speed, and weather 
 
 ### 1️⃣ Clone this repository
 ```bash
-git clone https://github.com/your-username/weather-now.git
+git clone https://github.com/Pradump2003/Weather-now.git
 cd weather-now
